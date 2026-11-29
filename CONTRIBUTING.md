@@ -49,7 +49,7 @@ The suite runs against SQLite (default), MySQL, MariaDB, and PostgreSQL. Set `DB
 DB_CONNECTION=pgsql composer test
 ```
 
-CI runs the full matrix — PHP 8.3–8.5 × Laravel 11–13 × 4 databases (36 cells). If your change touches driver-specific behaviour (string comparison semantics, schema discovery, transaction journalling), verify it on more than SQLite before opening a PR.
+CI runs the full matrix — PHP 8.3–8.6 × Laravel 11–13 × 4 databases, with PHP 8.6 on Laravel 13 only (40 cells). If your change touches driver-specific behaviour (string comparison semantics, schema discovery, transaction journalling), verify it on more than SQLite before opening a PR.
 
 ## Documentation
 
