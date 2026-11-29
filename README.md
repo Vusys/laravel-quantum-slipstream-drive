@@ -13,7 +13,7 @@ It goes beyond the classic single-key identity map: it rewrites key-set queries 
 ## Requirements
 
 - PHP 8.3+
-- Laravel 11, 12, or 13
+- Laravel 11, 12, or 13 (on PHP 8.6, Laravel 13 only)
 
 ## Installation
 

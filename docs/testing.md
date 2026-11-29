@@ -32,7 +32,7 @@ The read runs twice with the map on (the first fills it, the second may be answe
 | Fuzz                           | `composer fuzz`                              | Yes (`comprehensive` job, 4-DB matrix) |
 | Mutation                       | `composer mutate`                            | Yes (Stryker dashboard)                |
 
-CI runs the full matrix: PHP 8.3, 8.4, 8.5 × Laravel 11, 12, 13 × SQLite, MySQL, MariaDB, PostgreSQL — 36 cells total. Set `DB_CONNECTION` to `sqlite` (default), `mysql`, `mariadb`, or `pgsql` to run a suite against a specific backend locally.
+CI runs the full matrix: PHP 8.3, 8.4, 8.5, 8.6 × Laravel 11, 12, 13 × SQLite, MySQL, MariaDB, PostgreSQL, with PHP 8.6 on Laravel 13 only — 40 cells total. Set `DB_CONNECTION` to `sqlite` (default), `mysql`, `mariadb`, or `pgsql` to run a suite against a specific backend locally.
 
 The four quality gates every change must pass before push are:
 

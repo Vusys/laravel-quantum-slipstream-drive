@@ -40,8 +40,8 @@ reviews:
         intentional per CLAUDE.md.
     - path: '.github/workflows/**'
       instructions: |
-        Tests run a 24-cell matrix (PHP 8.3/8.4/8.5 × Laravel 11/12/13
-        × sqlite/mysql/mariadb/pgsql).
+        Tests run a 40-cell matrix (PHP 8.3/8.4/8.5/8.6 × Laravel 11/12/13
+        × sqlite/mysql/mariadb/pgsql, with PHP 8.6 on Laravel 13 only).
 
 chat:
   auto_reply: true
