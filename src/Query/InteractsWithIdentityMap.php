@@ -1983,7 +1983,7 @@ trait InteractsWithIdentityMap
                 continue;
             }
 
-            if ($hasRewrites && $graph !== null) {
+            if ($hasRewrites) {
                 $hasResult = $this->evaluateHasRewrites($mapEntry->model, $store, $graph);
 
                 if ($hasResult === EvaluationResult::Unknown) {
